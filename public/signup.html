@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Create account</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body data-page="signup">
+    <header>
+      <div class="wrap">
+        <nav>
+          <a href="/">Home</a>
+          <a href="/login.html">Log in</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="card">
+        <h2 style="margin-top:0;">Create account</h2>
+
+        <form id="signupForm">
+          <label for="email">Email</label>
+          <input id="email" type="email" required />
+
+          <label for="password">Password (min 8 chars)</label>
+          <input id="password" type="password" minlength="8" required />
+
+          <div style="margin-top:12px;">
+            <button class="primary" type="submit">Sign up</button>
+          </div>
+        </form>
+
+        <div id="msg"></div>
+      </div>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
